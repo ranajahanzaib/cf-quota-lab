@@ -140,9 +140,10 @@ fn output(r: &Report, o: &Output, formats: &[Format]) -> anyhow::Result<()> {
         std::fs::create_dir_all(dir)?;
         for format in formats {
             match format {
-                Format::Json => {
-                    std::fs::write(dir.join("run.json"), serde_json::to_string_pretty(r)?)?
-                }
+                Format::Json => std::fs::write(
+                    dir.join("run.json"),
+                    format!("{}\n", serde_json::to_string_pretty(r)?),
+                )?,
                 Format::Markdown => std::fs::write(dir.join("report.md"), render::markdown(r))?,
                 Format::Terminal => {}
             }
