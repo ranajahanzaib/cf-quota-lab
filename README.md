@@ -250,7 +250,6 @@ See [Limitations Documentation](docs/limitations.md) for full details.
 
 Contributions are welcome! Please review [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
-
 ## License & Custom Work
 
 [![Hire me](https://img.shields.io/badge/Open%20to%20work-work%40withrana.com-brightgreen)](mailto:work@withrana.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-workwithrana-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/workwithrana)
@@ -262,4 +261,3 @@ Contributions are welcome! Please review [CONTRIBUTING.md](CONTRIBUTING.md) and 
 **Author:** Rana Jahanzaib
 
 **Need this built for your stack?** Email me what you're working on: work@withrana.com
-
